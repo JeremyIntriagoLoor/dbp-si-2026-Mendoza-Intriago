@@ -29,11 +29,14 @@ Calculadora
 Mendoza Coello: Creamos los archivos necesarios para poder desarrollar una pagina web que son el .html y el .js guiandonos con lo que dice la clase tenemos botones de opciones como op y de numeros como num= en el css usamos esos nombres para añadirles un color de fondo.
 En el archivo de java añadimos las funciones de lo que hace la calculadora como sacar el porcentaje y que salte error al tratar de hacer cosas que no se pueden, funciona bien y como se indico en la clase esta es una pagina web global, que es de rendimiento medio y costo bajo.
 
+API-UBICACION
+Mendoza Coello: se realizo la actividad que la profesora mando a desarrollar con las indicaciones de la clase se utilizo los comandos para abrir un servidor local que son npm init -y npm install express y se borro los archivos del install express para que no se haga muy pesado al subirlo al github no entendi muy bien como era lo de los links href en el index para que se conectara con el leaflet asi que le pedi ayuda a la IA y me dijo que solo tenia que dejarlo ahi como si fuera un css que si se puede tener 2 href en el inicio seguimos las intrucciones del la profesora e ibamos paso a paso con esta actividad entendi que cuando las aplicaciones piden permisos para leer la ubicacion suelen ser para alimentar su base de datos y saber que tipo de gustos hay por zonas
+
 
 Pasos para poder ejecutar los archivos 
 1. tenemos que descargar node desde el navegador y ejecutarlo para que se descargue para finalizar se recomienda reiniciar para evitar cualquier problema al momento de usar los comandos
 2. abrimos la terminal en la carpeta que esta el proyecto y abrimos la terminal con ctrl+ñ
 3. en la terminal escribimo el siguiente comando npm init –y para que se abra el archivo .json 
-4. seguido ejecutamos el comando npm install express cabe recalcar que antes de ejecutar este comando tenemos que tener instalado el node por que si no, no deja aparte de que puede salir un error de desactivar una      configuracion del windows si es asi hay que ejecutar el siguiente comando Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+4. seguido ejecutamos el comando npm install express cabe recalcar que antes de ejecutar este comando tenemos que tener instalado el node por que si no, no deja aparte de que puede salir un error de desactivar una configuracion del windows si es asi hay que ejecutar el siguiente comando Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
 5. una vez esto abrimos el local host con el siguiente comando  Node server.js
 6. Si ya terminamos de revisar las cosas o queremos actualizar cerramos el servidor con ctrl+c y si queremos volver a abrir usamos el comando del paso 5
